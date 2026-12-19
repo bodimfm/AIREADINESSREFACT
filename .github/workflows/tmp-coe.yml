@@ -1,0 +1,9 @@
+name: Tmp CoE
+on:
+  workflow_dispatch:
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - run: echo ok
